@@ -7,7 +7,6 @@ Code and data for a master's thesis. The thesis nowcasts quarterly US real GDP g
 - GDP growth: 100 · Δlog(GDPC1) from FRED-QD, quarter on quarter
 - Predictors: FRED-MD (McCracken & Ng, 2016), 115 monthly series after removing 11 series
 - Vintage 2026-03 for both datasets, sample 1959Q2–2025Q4
-- October 2025 is missing for 21 series (US government shutdown) and is filled by linear interpolation
 
 The original CSV files are in `data/00_original_dataset/`.
 
