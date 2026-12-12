@@ -1,0 +1,26 @@
+\begin{tabular}{lllrrrr}
+\toprule
+ &  &  & \multicolumn{2}{c}{Rozšiřující se okno} & \multicolumn{2}{c}{Klouzavé okno} \\
+ &  &  & Celý testovací vzorek & Bez 2020Q2--Q3 & Celý testovací vzorek & Bez 2020Q2--Q3 \\
+Model & Prediktory & Metrika &  &  &  &  \\
+\midrule
+Ridge & korelace & RMSE & 0,907 & 1,044 & 0,895 & 1,058 \\
+ &  & MAE & 0,916 & 1,032 & 0,917 & 1,043 \\
+ & LASSO & RMSE & 0,813 & 0,943 & 0,834 & 1,007 \\
+ &  & MAE & 0,843 & 0,987 & 0,870 & 1,025 \\
+ & elastic net & RMSE & 0,816 & 1,041 & 0,834 & 1,100 \\
+ &  & MAE & 0,882 & 1,039 & 0,909 & 1,088 \\
+Random forest & korelace & RMSE & 1,046 & 1,054 & 1,057 & 1,073 \\
+ &  & MAE & 1,050 & 1,067 & 1,055 & 1,066 \\
+ & LASSO & RMSE & 1,053 & 1,097 & 1,055 & 1,096 \\
+ &  & MAE & 1,065 & 1,092 & 1,059 & 1,076 \\
+ & elastic net & RMSE & 1,048 & 1,117 & 1,031 & 1,113 \\
+ &  & MAE & 1,069 & 1,102 & 1,069 & 1,121 \\
+Gradient boosting & korelace & RMSE & 0,986 & 1,084 & 0,972 & 1,281 \\
+ &  & MAE & 0,996 & 1,033 & 1,103 & 1,252 \\
+ & LASSO & RMSE & 1,046 & 1,147 & 0,963 & 1,033 \\
+ &  & MAE & 1,049 & 1,069 & 0,944 & 0,944 \\
+ & elastic net & RMSE & 0,895 & 1,111 & 0,914 & 1,024 \\
+ &  & MAE & 0,953 & 1,023 & 0,897 & 0,905 \\
+\bottomrule
+\end{tabular}

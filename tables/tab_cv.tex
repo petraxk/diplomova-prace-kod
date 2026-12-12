@@ -1,0 +1,29 @@
+\begin{tabular}{lllrr}
+\toprule
+ &  &  & RMSE & RMSE/AR(2) \\
+Model & Data & Prediktory &  &  \\
+\midrule
+AR(2) & -- & -- & 0,550 & 1,000 \\
+U-MIDAS & blokování & korelace & 0,643 & 1,169 \\
+ &  & LASSO & 0,518 & 0,942 \\
+ &  & elastic net & 0,952 & 1,730 \\
+Ridge & blokování & korelace & 0,438 & 0,796 \\
+ &  & LASSO & 0,409 & 0,744 \\
+ &  & elastic net & 0,409 & 0,743 \\
+ & průměrování & korelace & 0,421 & 0,765 \\
+ &  & LASSO & 0,376 & 0,683 \\
+ &  & elastic net & 0,364 & 0,661 \\
+Random forest & blokování & korelace & 0,424 & 0,772 \\
+ &  & LASSO & 0,421 & 0,765 \\
+ &  & elastic net & 0,427 & 0,775 \\
+ & průměrování & korelace & 0,411 & 0,748 \\
+ &  & LASSO & 0,384 & 0,698 \\
+ &  & elastic net & 0,386 & 0,702 \\
+Gradient boosting & blokování & korelace & 0,423 & 0,770 \\
+ &  & LASSO & 0,454 & 0,825 \\
+ &  & elastic net & 0,431 & 0,784 \\
+ & průměrování & korelace & 0,415 & 0,754 \\
+ &  & LASSO & 0,409 & 0,744 \\
+ &  & elastic net & 0,403 & 0,733 \\
+\bottomrule
+\end{tabular}
