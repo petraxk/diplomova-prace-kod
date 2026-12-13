@@ -31,13 +31,17 @@ Random forest and gradient boosting use `random_state = 42`.
 
 ```
 data/
-  00_original_dataset/    FRED-MD and FRED-QD, vintage 2026-03
-  01_get_dataset/         transformed data, GDP growth
-  02_feature_selection/   selected predictors, train/test split
-  03_modelling/           model inputs, CV results, nowcasts, metrics, DM tests
-figures/                  figures (PNG)
-notebooks/                notebooks 01–04
-tables/                   LaTeX tables
+  00_original_dataset/        FRED-MD and FRED-QD, vintage 2026-03
+  01_get_dataset/             transformed data, GDP growth
+  02_feature_selection/       selected predictors, train/test split
+  03_modelling/               model inputs, CV results, nowcasts, metrics, DM tests
+figures/                      figures (PNG)
+notebooks/
+  01_get_dataset.ipynb        data transformations, GDP growth
+  02_feature_selection.ipynb  train/test split, predictor selection
+  03_modelling.ipynb          models, CV, nowcasts, metrics, DM tests
+  04_results.ipynb            tables and figures for the thesis
+tables/                       LaTeX tables
 ```
 
 Some outputs are not used in the thesis: `tables/tab_cv.tex`, `figures/obr_dulezitost.png` and `figures/obr_ar_rezidua.png`.
